@@ -45,8 +45,8 @@ n_dims = params.shape[1]
 n_cells = n_dims // 2  # tt 和 rr 各占一半
 
 # 恢复胞元尺寸
-x_number = 11
-y_number = 11
+x_number = 7
+y_number = 7
 assert n_cells == x_number * y_number, \
     f'参数维度 {n_dims} 不匹配 {x_number}x{y_number} 胞元 ({n_cells})'
 

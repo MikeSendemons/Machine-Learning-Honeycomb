@@ -117,7 +117,7 @@ def generate_parameters(cfg):
 
     # tt: 离散 {1, 2}，  rr: 连续 [2, 3)
     new_raw = raw[existing_n:]
-    tt = np.where(new_raw[:, :n_cells] < 0.5, 1, 2)
+    tt = np.where(new_raw[:, :n_cells] < 0.5, 1, 0.5)
     rr = new_raw[:, n_cells:] * 1.0 + 2.0
     new_params = np.column_stack([tt, rr])
 

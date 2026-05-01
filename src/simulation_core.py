@@ -215,7 +215,7 @@ def run_simulation(rr, tt, sample_id, x_number=11, y_number=11, l=10, h=20,
             explicitPrecision=SINGLE, nodalOutputPrecision=SINGLE,
             echoPrint=OFF, modelPrint=OFF, contactPrint=OFF, historyPrint=OFF,
             userSubroutine='', scratch='', resultsFormat=ODB,
-            multiprocessingMode=THREADS, numCpus=4, numDomains=4, numGPUs=0,
+            multiprocessingMode=THREADS, numCpus=128, numDomains=128, numGPUs=0,
             memory=memory_pct, memoryUnits=PERCENTAGE,
             getMemoryFromAnalysis=True)
 
