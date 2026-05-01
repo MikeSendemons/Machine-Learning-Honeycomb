@@ -2,7 +2,7 @@
 #
 # Abaqus/CAE Release 2024 replay file
 # Internal Version: 2023_09_21-20.55.25 RELr426 190762
-# Run by dolin on Wed Apr 29 14:33:23 2026
+# Run by dolin on Thu Apr 30 19:26:05 2026
 #
 
 # from driverUtils import executeOnCaeGraphicsStartup
@@ -21,17 +21,15 @@ execfile('main_workflow.py', __main__.__dict__)
 session.viewports['Viewport: 1'].setValues(displayedObject=None)
 #: The interaction property "IntProp-1" has been created.
 #: The interaction "Int-1" has been created.
-#: Model: E:/ma/src/Job-Tr-chiral-0.odb
+#: Model: E:/mp/src/Job-Tr-chiral-0.odb
 #: Number of Assemblies:         1
 #: Number of Assembly instances: 0
 #: Number of Part instances:     1
 #: Number of Meshes:             1
 #: Number of Element Sets:       125
-#: Number of Node Sets:          128
+#: Number of Node Sets:          127
 #: Number of Steps:              1
-#: [0] 未找到右边界节点
-#: [0] 历史区域总数: 0
-#: The model database has been saved to "E:\ma\src\chiral-Tr-0_failed.cae".
-#: [0] mass_scaling: 仿真完成，后处理未执行，Mass = 0.000180 t, Wall = 27s
+#: The model database has been saved to "E:\mp\src\chiral-Tr-0.cae".
+#: [0] E_eff = 0.0000 GPa, Poisson = -0.2419, Mass = 0.0002 t
 print('RT script done')
 #: RT script done

@@ -1,0 +1,1483 @@
+# -*- coding: mbcs -*-
+from part import *
+from material import *
+from section import *
+from assembly import *
+from step import *
+from interaction import *
+from load import *
+from mesh import *
+from optimization import *
+from job import *
+from sketch import *
+from visualization import *
+from connectorBehavior import *
+mdb.models['Model-1'].Material(name='fw')
+mdb.models['Model-1'].materials['fw'].Elastic(table=((80.0, 0.4), ))
+mdb.models['Model-1'].materials['fw'].Density(table=((1.2e-09, ), ))
+mdb.models['Model-1'].ConstrainedSketch(name='__profile__', sheetSize=100.0)
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    7.68599819500681), point2=(2.31400180499319, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.31400180499319, 
+    5.0), point2=(5.0, 2.31400180499319))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    2.31400180499319), point2=(7.68599819500681, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.68599819500681, 
+    5.0), point2=(5.0, 7.68599819500681))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    17.004880873347), point2=(2.99511912665303, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.99511912665303, 
+    15.0), point2=(5.0, 12.995119126653))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    12.995119126653), point2=(7.00488087334697, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.00488087334697, 
+    15.0), point2=(5.0, 17.004880873347))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    27.1126241543214), point2=(2.88737584567856, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.88737584567856, 
+    25.0), point2=(5.0, 22.8873758456786))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    22.8873758456786), point2=(7.11262415432144, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.11262415432144, 
+    25.0), point2=(5.0, 27.1126241543214))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    37.4491579375942), point2=(2.55084206240576, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.55084206240576, 
+    35.0), point2=(5.0, 32.5508420624058))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    32.5508420624058), point2=(7.44915793759424, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.44915793759424, 
+    35.0), point2=(5.0, 37.4491579375942))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    47.3071057654674), point2=(2.69289423453259, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.69289423453259, 
+    45.0), point2=(5.0, 42.6928942345326))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    42.6928942345326), point2=(7.30710576546741, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.30710576546741, 
+    45.0), point2=(5.0, 47.3071057654674))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    57.2690666206995), point2=(2.73093337930047, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.73093337930047, 
+    55.0), point2=(5.0, 52.7309333793005))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    52.7309333793005), point2=(7.26906662069953, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.26906662069953, 
+    55.0), point2=(5.0, 57.2690666206995))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    67.6358926893248), point2=(2.36410731067519, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(2.36410731067519, 
+    65.0), point2=(5.0, 62.3641073106752))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(5.0, 
+    62.3641073106752), point2=(7.63589268932481, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(7.63589268932481, 
+    65.0), point2=(5.0, 67.6358926893248))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    7.34677430918044), point2=(12.6532256908196, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.6532256908196, 
+    5.0), point2=(15.0, 2.65322569081956))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    2.65322569081956), point2=(17.3467743091804, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.3467743091804, 
+    5.0), point2=(15.0, 7.34677430918044))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    17.3711129949805), point2=(12.6288870050195, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.6288870050195, 
+    15.0), point2=(15.0, 12.6288870050195))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    12.6288870050195), point2=(17.3711129949805, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.3711129949805, 
+    15.0), point2=(15.0, 17.3711129949805))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    27.548737765423), point2=(12.451262234577, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.451262234577, 
+    25.0), point2=(15.0, 22.451262234577))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    22.451262234577), point2=(17.548737765423, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.548737765423, 
+    25.0), point2=(15.0, 27.548737765423))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    37.4679797088781), point2=(12.5320202911219, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.5320202911219, 
+    35.0), point2=(15.0, 32.5320202911219))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    32.5320202911219), point2=(17.4679797088781, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.4679797088781, 
+    35.0), point2=(15.0, 37.4679797088781))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    47.14159692991), point2=(12.85840307009, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.85840307009, 
+    45.0), point2=(15.0, 42.85840307009))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    42.85840307009), point2=(17.14159692991, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.14159692991, 
+    45.0), point2=(15.0, 47.14159692991))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    57.4971155253212), point2=(12.5028844746788, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.5028844746788, 
+    55.0), point2=(15.0, 52.5028844746788))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    52.5028844746788), point2=(17.4971155253212, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.4971155253212, 
+    55.0), point2=(15.0, 57.4971155253212))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    67.3871832733468), point2=(12.6128167266532, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(12.6128167266532, 
+    65.0), point2=(15.0, 62.6128167266532))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(15.0, 
+    62.6128167266532), point2=(17.3871832733468, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(17.3871832733468, 
+    65.0), point2=(15.0, 67.3871832733468))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    7.54437215245079), point2=(22.4556278475492, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.4556278475492, 
+    5.0), point2=(25.0, 2.45562784754921))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    2.45562784754921), point2=(27.5443721524508, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.5443721524508, 
+    5.0), point2=(25.0, 7.54437215245079))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    17.9920185788347), point2=(22.0079814211653, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.0079814211653, 
+    15.0), point2=(25.0, 12.0079814211653))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    12.0079814211653), point2=(27.9920185788347, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.9920185788347, 
+    15.0), point2=(25.0, 17.9920185788347))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    27.9683984171852), point2=(22.0316015828148, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.0316015828148, 
+    25.0), point2=(25.0, 22.0316015828148))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    22.0316015828148), point2=(27.9683984171852, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.9683984171852, 
+    25.0), point2=(25.0, 27.9683984171852))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    37.2639137012923), point2=(22.7360862987077, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.7360862987077, 
+    35.0), point2=(25.0, 32.7360862987077))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    32.7360862987077), point2=(27.2639137012923, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.2639137012923, 
+    35.0), point2=(25.0, 37.2639137012923))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    47.5341384567996), point2=(22.4658615432004, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.4658615432004, 
+    45.0), point2=(25.0, 42.4658615432004))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    42.4658615432004), point2=(27.5341384567996, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.5341384567996, 
+    45.0), point2=(25.0, 47.5341384567996))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    57.4345308445061), point2=(22.5654691554939, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.5654691554939, 
+    55.0), point2=(25.0, 52.5654691554939))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    52.5654691554939), point2=(27.4345308445061, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.4345308445061, 
+    55.0), point2=(25.0, 57.4345308445061))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    67.4624027038326), point2=(22.5375972961674, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(22.5375972961674, 
+    65.0), point2=(25.0, 62.5375972961674))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(25.0, 
+    62.5375972961674), point2=(27.4624027038326, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(27.4624027038326, 
+    65.0), point2=(25.0, 67.4624027038326))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    7.37751782268602), point2=(32.622482177314, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.622482177314, 
+    5.0), point2=(35.0, 2.62248217731398))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    2.62248217731398), point2=(37.377517822686, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.377517822686, 
+    5.0), point2=(35.0, 7.37751782268602))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    17.2611377662679), point2=(32.7388622337321, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.7388622337321, 
+    15.0), point2=(35.0, 12.7388622337321))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    12.7388622337321), point2=(37.2611377662679, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.2611377662679, 
+    15.0), point2=(35.0, 17.2611377662679))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    27.3878479367947), point2=(32.6121520632053, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.6121520632053, 
+    25.0), point2=(35.0, 22.6121520632053))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    22.6121520632053), point2=(37.3878479367947, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.3878479367947, 
+    25.0), point2=(35.0, 27.3878479367947))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    37.5400576488423), point2=(32.4599423511577, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.4599423511577, 
+    35.0), point2=(35.0, 32.4599423511577))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    32.4599423511577), point2=(37.5400576488423, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.5400576488423, 
+    35.0), point2=(35.0, 37.5400576488423))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    47.0991597893334), point2=(32.9008402106666, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.9008402106666, 
+    45.0), point2=(35.0, 42.9008402106666))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    42.9008402106666), point2=(37.0991597893334, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.0991597893334, 
+    45.0), point2=(35.0, 47.0991597893334))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    57.2664597829909), point2=(32.7335402170091, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.7335402170091, 
+    55.0), point2=(35.0, 52.7335402170091))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    52.7335402170091), point2=(37.2664597829909, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.2664597829909, 
+    55.0), point2=(35.0, 57.2664597829909))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    67.2101281262043), point2=(32.7898718737957, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(32.7898718737957, 
+    65.0), point2=(35.0, 62.7898718737957))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(35.0, 
+    62.7898718737957), point2=(37.2101281262043, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(37.2101281262043, 
+    65.0), point2=(35.0, 67.2101281262043))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    7.81563427250827), point2=(42.1843657274917, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.1843657274917, 
+    5.0), point2=(45.0, 2.18436572749173))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    2.18436572749173), point2=(47.8156342725083, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.8156342725083, 
+    5.0), point2=(45.0, 7.81563427250827))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    17.2594335454658), point2=(42.7405664545342, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.7405664545342, 
+    15.0), point2=(45.0, 12.7405664545342))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    12.7405664545342), point2=(47.2594335454658, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.2594335454658, 
+    15.0), point2=(45.0, 17.2594335454658))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    27.1598913265843), point2=(42.8401086734157, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.8401086734157, 
+    25.0), point2=(45.0, 22.8401086734157))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    22.8401086734157), point2=(47.1598913265843, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.1598913265843, 
+    25.0), point2=(45.0, 27.1598913265843))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    37.3709470157499), point2=(42.6290529842501, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.6290529842501, 
+    35.0), point2=(45.0, 32.6290529842501))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    32.6290529842501), point2=(47.3709470157499, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.3709470157499, 
+    35.0), point2=(45.0, 37.3709470157499))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    47.1927687821175), point2=(42.8072312178825, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.8072312178825, 
+    45.0), point2=(45.0, 42.8072312178825))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    42.8072312178825), point2=(47.1927687821175, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.1927687821175, 
+    45.0), point2=(45.0, 47.1927687821175))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    57.5463132143616), point2=(42.4536867856384, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.4536867856384, 
+    55.0), point2=(45.0, 52.4536867856384))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    52.4536867856384), point2=(47.5463132143616, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.5463132143616, 
+    55.0), point2=(45.0, 57.5463132143616))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    67.0416735223444), point2=(42.9583264776556, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(42.9583264776556, 
+    65.0), point2=(45.0, 62.9583264776556))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(45.0, 
+    62.9583264776556), point2=(47.0416735223444, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(47.0416735223444, 
+    65.0), point2=(45.0, 67.0416735223444))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    7.58197453767517), point2=(52.4180254623248, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.4180254623248, 
+    5.0), point2=(55.0, 2.41802546232483))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    2.41802546232483), point2=(57.5819745376752, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.5819745376752, 
+    5.0), point2=(55.0, 7.58197453767517))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    17.6996661048852), point2=(52.3003338951148, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.3003338951148, 
+    15.0), point2=(55.0, 12.3003338951148))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    12.3003338951148), point2=(57.6996661048852, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.6996661048852, 
+    15.0), point2=(55.0, 17.6996661048852))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    27.7643464877965), point2=(52.2356535122035, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.2356535122035, 
+    25.0), point2=(55.0, 22.2356535122035))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    22.2356535122035), point2=(57.7643464877965, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.7643464877965, 
+    25.0), point2=(55.0, 27.7643464877965))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    37.0200148805999), point2=(52.9799851194001, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.9799851194001, 
+    35.0), point2=(55.0, 32.9799851194001))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    32.9799851194001), point2=(57.0200148805999, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.0200148805999, 
+    35.0), point2=(55.0, 37.0200148805999))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    47.5565627555939), point2=(52.4434372444061, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.4434372444061, 
+    45.0), point2=(55.0, 42.4434372444061))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    42.4434372444061), point2=(57.5565627555939, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.5565627555939, 
+    45.0), point2=(55.0, 47.5565627555939))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    57.9946927224079), point2=(52.0053072775921, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.0053072775921, 
+    55.0), point2=(55.0, 52.0053072775921))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    52.0053072775921), point2=(57.9946927224079, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.9946927224079, 
+    55.0), point2=(55.0, 57.9946927224079))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    67.1521935808046), point2=(52.8478064191954, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(52.8478064191954, 
+    65.0), point2=(55.0, 62.8478064191954))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(55.0, 
+    62.8478064191954), point2=(57.1521935808046, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(57.1521935808046, 
+    65.0), point2=(55.0, 67.1521935808046))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    7.36267593518108), point2=(62.6373240648189, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.6373240648189, 
+    5.0), point2=(65.0, 2.63732406481892))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    2.63732406481892), point2=(67.3626759351811, 5.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.3626759351811, 
+    5.0), point2=(65.0, 7.36267593518108))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    17.8005766791773), point2=(62.1994233208227, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.1994233208227, 
+    15.0), point2=(65.0, 12.1994233208227))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    12.1994233208227), point2=(67.8005766791773, 15.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.8005766791773, 
+    15.0), point2=(65.0, 17.8005766791773))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    27.1545197843826), point2=(62.8454802156174, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.8454802156174, 
+    25.0), point2=(65.0, 22.8454802156174))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    22.8454802156174), point2=(67.1545197843826, 25.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.1545197843826, 
+    25.0), point2=(65.0, 27.1545197843826))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    37.1174762480321), point2=(62.8825237519679, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.8825237519679, 
+    35.0), point2=(65.0, 32.8825237519679))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    32.8825237519679), point2=(67.1174762480321, 35.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.1174762480321, 
+    35.0), point2=(65.0, 37.1174762480321))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    47.3812410170238), point2=(62.6187589829762, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.6187589829762, 
+    45.0), point2=(65.0, 42.6187589829762))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    42.6187589829762), point2=(67.3812410170238, 45.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.3812410170238, 
+    45.0), point2=(65.0, 47.3812410170238))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    57.1999403985162), point2=(62.8000596014838, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.8000596014838, 
+    55.0), point2=(65.0, 52.8000596014838))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    52.8000596014838), point2=(67.1999403985162, 55.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.1999403985162, 
+    55.0), point2=(65.0, 57.1999403985162))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    67.7626555937923), point2=(62.2373444062077, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(62.2373444062077, 
+    65.0), point2=(65.0, 62.2373444062077))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(65.0, 
+    62.2373444062077), point2=(67.7626555937923, 65.0))
+mdb.models['Model-1'].sketches['__profile__'].Line(point1=(67.7626555937923, 
+    65.0), point2=(65.0, 67.7626555937923))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    10.0), point2=(7.68599819500681, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    5.0), point2=(5.0, 7.68599819500681), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    0.0), point2=(2.31400180499319, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 5.0), point2=(5.0, 2.31400180499319), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    20.0), point2=(7.00488087334697, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    15.0), point2=(5.0, 17.004880873347), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    10.0), point2=(2.99511912665303, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 15.0), point2=(5.0, 12.995119126653), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    30.0), point2=(7.11262415432144, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    25.0), point2=(5.0, 27.1126241543214), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    20.0), point2=(2.88737584567856, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 25.0), point2=(5.0, 22.8873758456786), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    40.0), point2=(7.44915793759424, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    35.0), point2=(5.0, 37.4491579375942), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    30.0), point2=(2.55084206240576, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 35.0), point2=(5.0, 32.5508420624058), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    50.0), point2=(7.30710576546741, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    45.0), point2=(5.0, 47.3071057654674), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    40.0), point2=(2.69289423453259, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 45.0), point2=(5.0, 42.6928942345326), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    60.0), point2=(7.26906662069953, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    55.0), point2=(5.0, 57.2690666206995), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    50.0), point2=(2.73093337930047, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 55.0), point2=(5.0, 52.7309333793005), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    70.0), point2=(7.63589268932481, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(0.0, 
+    65.0), point2=(5.0, 67.6358926893248), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(5.0, 
+    60.0), point2=(2.36410731067519, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 65.0), point2=(5.0, 62.3641073106752), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 10.0), point2=(17.3467743091804, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 5.0), point2=(15.0, 7.34677430918044), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 0.0), point2=(12.6532256908196, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 5.0), point2=(15.0, 2.65322569081956), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 20.0), point2=(17.3711129949805, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 15.0), point2=(15.0, 17.3711129949805), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 10.0), point2=(12.6288870050195, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 15.0), point2=(15.0, 12.6288870050195), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 30.0), point2=(17.548737765423, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 25.0), point2=(15.0, 27.548737765423), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 20.0), point2=(12.451262234577, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 25.0), point2=(15.0, 22.451262234577), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 40.0), point2=(17.4679797088781, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 35.0), point2=(15.0, 37.4679797088781), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 30.0), point2=(12.5320202911219, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 35.0), point2=(15.0, 32.5320202911219), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 50.0), point2=(17.14159692991, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 45.0), point2=(15.0, 47.14159692991), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 40.0), point2=(12.85840307009, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 45.0), point2=(15.0, 42.85840307009), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 60.0), point2=(17.4971155253212, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 55.0), point2=(15.0, 57.4971155253212), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 50.0), point2=(12.5028844746788, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 55.0), point2=(15.0, 52.5028844746788), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 70.0), point2=(17.3871832733468, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    10.0, 65.0), point2=(15.0, 67.3871832733468), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    15.0, 60.0), point2=(12.6128167266532, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 65.0), point2=(15.0, 62.6128167266532), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 10.0), point2=(27.5443721524508, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 5.0), point2=(25.0, 7.54437215245079), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 0.0), point2=(22.4556278475492, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 5.0), point2=(25.0, 2.45562784754921), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 20.0), point2=(27.9920185788347, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 15.0), point2=(25.0, 17.9920185788347), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 10.0), point2=(22.0079814211653, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 15.0), point2=(25.0, 12.0079814211653), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 30.0), point2=(27.9683984171852, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 25.0), point2=(25.0, 27.9683984171852), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 20.0), point2=(22.0316015828148, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 25.0), point2=(25.0, 22.0316015828148), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 40.0), point2=(27.2639137012923, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 35.0), point2=(25.0, 37.2639137012923), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 30.0), point2=(22.7360862987077, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 35.0), point2=(25.0, 32.7360862987077), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 50.0), point2=(27.5341384567996, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 45.0), point2=(25.0, 47.5341384567996), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 40.0), point2=(22.4658615432004, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 45.0), point2=(25.0, 42.4658615432004), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 60.0), point2=(27.4345308445061, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 55.0), point2=(25.0, 57.4345308445061), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 50.0), point2=(22.5654691554939, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 55.0), point2=(25.0, 52.5654691554939), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 70.0), point2=(27.4624027038326, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    20.0, 65.0), point2=(25.0, 67.4624027038326), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    25.0, 60.0), point2=(22.5375972961674, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 65.0), point2=(25.0, 62.5375972961674), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 10.0), point2=(37.377517822686, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 5.0), point2=(35.0, 7.37751782268602), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 0.0), point2=(32.622482177314, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 5.0), point2=(35.0, 2.62248217731398), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 20.0), point2=(37.2611377662679, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 15.0), point2=(35.0, 17.2611377662679), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 10.0), point2=(32.7388622337321, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 15.0), point2=(35.0, 12.7388622337321), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 30.0), point2=(37.3878479367947, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 25.0), point2=(35.0, 27.3878479367947), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 20.0), point2=(32.6121520632053, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 25.0), point2=(35.0, 22.6121520632053), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 40.0), point2=(37.5400576488423, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 35.0), point2=(35.0, 37.5400576488423), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 30.0), point2=(32.4599423511577, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 35.0), point2=(35.0, 32.4599423511577), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 50.0), point2=(37.0991597893334, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 45.0), point2=(35.0, 47.0991597893334), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 40.0), point2=(32.9008402106666, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 45.0), point2=(35.0, 42.9008402106666), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 60.0), point2=(37.2664597829909, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 55.0), point2=(35.0, 57.2664597829909), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 50.0), point2=(32.7335402170091, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 55.0), point2=(35.0, 52.7335402170091), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 70.0), point2=(37.2101281262043, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    30.0, 65.0), point2=(35.0, 67.2101281262043), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    35.0, 60.0), point2=(32.7898718737957, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 65.0), point2=(35.0, 62.7898718737957), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 10.0), point2=(47.8156342725083, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 5.0), point2=(45.0, 7.81563427250827), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 0.0), point2=(42.1843657274917, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 5.0), point2=(45.0, 2.18436572749173), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 20.0), point2=(47.2594335454658, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 15.0), point2=(45.0, 17.2594335454658), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 10.0), point2=(42.7405664545342, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 15.0), point2=(45.0, 12.7405664545342), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 30.0), point2=(47.1598913265843, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 25.0), point2=(45.0, 27.1598913265843), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 20.0), point2=(42.8401086734157, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 25.0), point2=(45.0, 22.8401086734157), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 40.0), point2=(47.3709470157499, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 35.0), point2=(45.0, 37.3709470157499), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 30.0), point2=(42.6290529842501, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 35.0), point2=(45.0, 32.6290529842501), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 50.0), point2=(47.1927687821175, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 45.0), point2=(45.0, 47.1927687821175), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 40.0), point2=(42.8072312178825, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 45.0), point2=(45.0, 42.8072312178825), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 60.0), point2=(47.5463132143616, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 55.0), point2=(45.0, 57.5463132143616), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 50.0), point2=(42.4536867856384, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 55.0), point2=(45.0, 52.4536867856384), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 70.0), point2=(47.0416735223444, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    40.0, 65.0), point2=(45.0, 67.0416735223444), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    45.0, 60.0), point2=(42.9583264776556, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 65.0), point2=(45.0, 62.9583264776556), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 10.0), point2=(57.5819745376752, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 5.0), point2=(55.0, 7.58197453767517), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 0.0), point2=(52.4180254623248, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 5.0), point2=(55.0, 2.41802546232483), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 20.0), point2=(57.6996661048852, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 15.0), point2=(55.0, 17.6996661048852), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 10.0), point2=(52.3003338951148, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 15.0), point2=(55.0, 12.3003338951148), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 30.0), point2=(57.7643464877965, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 25.0), point2=(55.0, 27.7643464877965), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 20.0), point2=(52.2356535122035, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 25.0), point2=(55.0, 22.2356535122035), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 40.0), point2=(57.0200148805999, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 35.0), point2=(55.0, 37.0200148805999), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 30.0), point2=(52.9799851194001, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 35.0), point2=(55.0, 32.9799851194001), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 50.0), point2=(57.5565627555939, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 45.0), point2=(55.0, 47.5565627555939), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 40.0), point2=(52.4434372444061, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 45.0), point2=(55.0, 42.4434372444061), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 60.0), point2=(57.9946927224079, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 55.0), point2=(55.0, 57.9946927224079), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 50.0), point2=(52.0053072775921, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 55.0), point2=(55.0, 52.0053072775921), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 70.0), point2=(57.1521935808046, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    50.0, 65.0), point2=(55.0, 67.1521935808046), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    55.0, 60.0), point2=(52.8478064191954, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 65.0), point2=(55.0, 62.8478064191954), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 10.0), point2=(67.3626759351811, 5.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 5.0), point2=(65.0, 7.36267593518108), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 0.0), point2=(62.6373240648189, 5.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 5.0), point2=(65.0, 2.63732406481892), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 20.0), point2=(67.8005766791773, 15.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 15.0), point2=(65.0, 17.8005766791773), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 10.0), point2=(62.1994233208227, 15.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 15.0), point2=(65.0, 12.1994233208227), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 30.0), point2=(67.1545197843826, 25.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 25.0), point2=(65.0, 27.1545197843826), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 20.0), point2=(62.8454802156174, 25.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 25.0), point2=(65.0, 22.8454802156174), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 40.0), point2=(67.1174762480321, 35.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 35.0), point2=(65.0, 37.1174762480321), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 30.0), point2=(62.8825237519679, 35.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 35.0), point2=(65.0, 32.8825237519679), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 50.0), point2=(67.3812410170238, 45.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 45.0), point2=(65.0, 47.3812410170238), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 40.0), point2=(62.6187589829762, 45.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 45.0), point2=(65.0, 42.6187589829762), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 60.0), point2=(67.1999403985162, 55.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 55.0), point2=(65.0, 57.1999403985162), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 50.0), point2=(62.8000596014838, 55.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 55.0), point2=(65.0, 52.8000596014838), vector=(0.0, -1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 70.0), point2=(67.7626555937923, 65.0), vector=(1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    60.0, 65.0), point2=(65.0, 67.7626555937923), vector=(0.0, 1.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    65.0, 60.0), point2=(62.2373444062077, 65.0), vector=(-1.0, 0.0))
+mdb.models['Model-1'].sketches['__profile__'].ArcByStartEndTangent(point1=(
+    70.0, 65.0), point2=(65.0, 62.2373444062077), vector=(0.0, -1.0))
+mdb.models['Model-1'].Part(dimensionality=THREE_D, name='Part-1', type=
+    DEFORMABLE_BODY)
+mdb.models['Model-1'].parts['Part-1'].BaseShellExtrude(depth=20, sketch=
+    mdb.models['Model-1'].sketches['__profile__'])
+del mdb.models['Model-1'].sketches['__profile__']
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:11 #c0000000 #d7 ]', ), ), name='Set-0-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-0'], sectionName=
+    'Section-0-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:11 #2be00000 #8 ]', ), ), name='Set-0-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-1'], sectionName=
+    'Section-0-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:10 #f8000000 #400000a ]', ), ), name='Set-0-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-2'], sectionName=
+    'Section-0-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:9 #be000000 #2 #1 ]', ), ), name='Set-0-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-3'], sectionName=
+    'Section-0-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:8 #af8000 #40000000 ]', ), ), name='Set-0-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-4'], sectionName=
+    'Section-0-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:6 #2be00000 #0 #100000 ]', ), ), name='Set-0-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-5'], sectionName=
+    'Section-0-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:4 #bf00000 #0 #4000000 ]', ), ), name='Set-0-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-0-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-0-6'], sectionName=
+    'Section-0-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:11 #1af000 #20 ]', ), ), name='Set-1-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-0'], sectionName=
+    'Section-1-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:11 #10010af0 ]', ), ), name='Set-1-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-1'], sectionName=
+    'Section-1-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:10 #2bc00 #104 ]', ), ), name='Set-1-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-2'], sectionName=
+    'Section-1-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:9 #af #10001 ]', ), ), name='Set-1-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-3'], sectionName=
+    'Section-1-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:7 #2bc000 #400000 #40 ]', ), ), name='Set-1-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-4'], sectionName=
+    'Section-1-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:5 #af00000 #10000000 #100000 ]', ), ), name='Set-1-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-5'], sectionName=
+    'Section-1-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:3 #de000 #4000000:2 ]', ), ), name='Set-1-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-1-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-1-6'], sectionName=
+    'Section-1-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:10 #6bc0000 #40000 ]', ), ), name='Set-2-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-0'], sectionName=
+    'Section-2-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:10 #4002bc #400 ]', ), ), name='Set-2-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-1'], sectionName=
+    'Section-2-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:9 #af00 #4040 ]', ), ), name='Set-2-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-2'], sectionName=
+    'Section-2-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:8 #5780 #1010 ]', ), ), name='Set-2-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-3'], sectionName=
+    'Section-2-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:6 #15e000 #40000 #800 ]', ), ), name='Set-2-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-4'], sectionName=
+    'Section-2-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:4 #af000 #1000000 #20000 ]', ), ), name='Set-2-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-5'], sectionName=
+    'Section-2-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:2 #378000 #20000 #10000 ]', ), ), name='Set-2-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-2-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-2-6'], sectionName=
+    'Section-2-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:9 #1af0000 #1000000 ]', ), ), name='Set-3-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-0'], sectionName=
+    'Section-3-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:8 #af000000 #100000 #100 ]', ), ), name='Set-3-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-1'], sectionName=
+    'Section-3-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:7 #2bc00000 #10000000 #4000 ]', ), ), name='Set-3-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-2'], sectionName=
+    'Section-3-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:6 #c0000000 #400002b #2000 ]', ), ), name='Set-3-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-3'], sectionName=
+    'Section-3-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:5 #af000 #80000 #4 ]', ), ), name='Set-3-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-4'], sectionName=
+    'Section-3-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:3 #15e0 #40000:2 ]', ), ), name='Set-3-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-5'], sectionName=
+    'Section-3-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0 #de0000 #80000 #800 ]', ), ), name='Set-3-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-3-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-3-6'], sectionName=
+    'Section-3-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:7 #c0000000 #6b #400000 ]', ), ), name='Set-4-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-0'], sectionName=
+    'Section-4-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:7 #2bc0 #40000004 ]', ), ), name='Set-4-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-1'], sectionName=
+    'Section-4-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:5 #f0000000 #a #10000400 ]', ), ), name='Set-4-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-2'], sectionName=
+    'Section-4-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:4 #f0000000 #a #1 #10 ]', ), ), name='Set-4-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-3'], sectionName=
+    'Section-4-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:3 #af00000 #0 #10001 ]', ), ), name='Set-4-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-4'], sectionName=
+    'Section-4-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:2 #5780 #1000200 ]', ), ), name='Set-4-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-5'], sectionName=
+    'Section-4-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#78000000 #200003 #2000 ]', ), ), name='Set-4-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-4-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-4-6'], sectionName=
+    'Section-4-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:6 #1af0 #0 #10 ]', ), ), name='Set-5-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-0'], sectionName=
+    'Section-5-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:5 #af0 #100 #1000 ]', ), ), name='Set-5-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-1'], sectionName=
+    'Section-5-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:3 #f0000000 #a #100 #4 ]', ), ), name='Set-5-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-2'], sectionName=
+    'Section-5-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:2 #2bc00000 #0 #1 #4 ]', ), ), name='Set-5-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-3'], sectionName=
+    'Section-5-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0 #af000000 #4000000:2 ]', ), ), name='Set-5-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-4'], sectionName=
+    'Section-5-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0 #100002bc #800 ]', ), ), name='Set-5-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-5'], sectionName=
+    'Section-5-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#800de000 #40 ]', ), ), name='Set-5-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-5-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-5-6'], sectionName=
+    'Section-5-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:4 #ef0 #0 #400 ]', ), ), name='Set-6-0')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-0', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-0'], sectionName=
+    'Section-6-0', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:2 #c0000000 #1b #100 #400 ]', ), ), name='Set-6-1')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-1', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-1'], sectionName=
+    'Section-6-1', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0:2 #6f #4:2 ]', ), ), name='Set-6-2')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-2', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-2'], sectionName=
+    'Section-6-2', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#0 #1bc00 #10000010 ]', ), ), name='Set-6-3')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-3', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-3'], sectionName=
+    'Section-6-3', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#6f00000 #40004000 ]', ), ), name='Set-6-4')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-4', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-4'], sectionName=
+    'Section-6-4', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#1001bc0 #100 ]', ), ), name='Set-6-5')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-5', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-5'], sectionName=
+    'Section-6-5', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#2043f ]', ), ), name='Set-6-6')
+mdb.models['Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='fw', name='Section-6-6', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Model-1'].parts['Part-1'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Model-1'].parts['Part-1'].sets['Set-6-6'], sectionName=
+    'Section-6-6', thicknessAssignment=FROM_SECTION)
+mdb.models['Model-1'].parts['Part-1'].RemoveRedundantEntities(edgeList=
+    mdb.models['Model-1'].parts['Part-1'].edges, vertexList=
+    mdb.models['Model-1'].parts['Part-1'].vertices)
+#* None of the selected vertices
+#* or edges are redundant.
+mdb.models['Model-1'].rootAssembly.DatumCsysByDefault(CARTESIAN)
+mdb.models['Model-1'].rootAssembly.Instance(dependent=ON, name='Part-1', part=
+    mdb.models['Model-1'].parts['Part-1'])
+mdb.models['Model-1'].rootAssembly.getMassProperties(useMesh=True)
+mdb.models['Model-1'].rootAssembly.Set(name='Right_side', vertices=
+    mdb.models['Model-1'].rootAssembly.instances['Part-1'].vertices.getSequenceFromMask(
+    mask=('[#c00c00 #c000 #c0000 #c00000 #0 #c0 #0', ' #c ]', ), ))
+mdb.models['Model-1'].rootAssembly.Set(name='down_side', vertices=
+    mdb.models['Model-1'].rootAssembly.instances['Part-1'].vertices.getSequenceFromMask(
+    mask=('[#0:7 #30 #0:2 #300 #0:2 #3 #0', ' #3000 #0 #3 #300 #c0 ]', ), ))
+mdb.models['Model-1'].rootAssembly.Set(name='up_side', vertices=
+    mdb.models['Model-1'].rootAssembly.instances['Part-1'].vertices.getSequenceFromMask(
+    mask=('[#300 #c00000c #c0000000 #0 #c000 #c0000000 #0', ' #30000000 ]', ), 
+    ))
+mdb.models['Model-1'].ExplicitDynamicsStep(improvedDtMethod=ON, name='Step-1', 
+    previous='Initial')
+mdb.models['Model-1'].HistoryOutputRequest(createStepName='Step-1', name=
+    'H-Output-right', rebar=EXCLUDE, region=
+    mdb.models['Model-1'].rootAssembly.sets['Right_side'], sectionPoints=
+    DEFAULT, variables=('U1', 'U2', 'U3', 'UR1', 'UR2', 'UR3', 'COOR1', 
+    'COOR2', 'COOR3', 'RF1', 'RF2', 'RF3'))
+mdb.models['Model-1'].HistoryOutputRequest(createStepName='Step-1', name=
+    'H-Output-down', rebar=EXCLUDE, region=
+    mdb.models['Model-1'].rootAssembly.sets['down_side'], sectionPoints=DEFAULT
+    , variables=('U1', 'U2', 'U3', 'UR1', 'UR2', 'UR3', 'COOR1', 'COOR2', 
+    'COOR3', 'RF1', 'RF2', 'RF3'))
+mdb.models['Model-1'].HistoryOutputRequest(createStepName='Step-1', name=
+    'H-Output-up', rebar=EXCLUDE, region=
+    mdb.models['Model-1'].rootAssembly.sets['up_side'], sectionPoints=DEFAULT, 
+    variables=('U1', 'U2', 'U3', 'UR1', 'UR2', 'UR3', 'COOR1', 'COOR2', 
+    'COOR3', 'RF1', 'RF2', 'RF3'))
+mdb.models['Model-1'].HistoryOutputRequest(createStepName='Step-1', name=
+    'H-Output-energy', rebar=EXCLUDE, region=MODEL, sectionPoints=DEFAULT, 
+    variables=('ALLSE', ))
+mdb.models['Model-1'].ContactProperty('IntProp-1')
+mdb.models['Model-1'].interactionProperties['IntProp-1'].TangentialBehavior(
+    formulation=FRICTIONLESS)
+mdb.models['Model-1'].interactionProperties['IntProp-1'].NormalBehavior(
+    allowSeparation=ON, constraintEnforcementMethod=DEFAULT, 
+    pressureOverclosure=HARD)
+mdb.models['Model-1'].ContactExp(createStepName='Initial', name='Int-1')
+mdb.models['Model-1'].interactions['Int-1'].includedPairs.setValuesInStep(
+    stepName='Initial', useAllstar=ON)
+mdb.models['Model-1'].interactions['Int-1'].contactPropertyAssignments.appendInStep(
+    assignments=((GLOBAL, SELF, 'IntProp-1'), ), stepName='Initial')
+mdb.models['Model-1'].TabularAmplitude(data=((0.0, 0.0), (1.0, 1.0)), name=
+    'Amp-1', smooth=SOLVER_DEFAULT, timeSpan=STEP)
+mdb.models['Model-1'].rootAssembly.Set(edges=
+    mdb.models['Model-1'].rootAssembly.instances['Part-1'].edges.getSequenceFromMask(
+    mask=('[#0:13 #4000 #0:5 #4 #0:4 #4 #0:2', 
+    ' #400000 #0:2 #100000 #0 #10000000 #200000 ]', ), ), name='Set-3')
+mdb.models['Model-1'].DisplacementBC(amplitude=UNSET, createStepName='Step-1', 
+    distributionType=UNIFORM, fieldName='', fixed=OFF, localCsys=None, name=
+    'BC-1', region=mdb.models['Model-1'].rootAssembly.sets['Set-3'], u1=0.0, 
+    u2=0.0, u3=0.0, ur1=0.0, ur2=0.0, ur3=0.0)
+mdb.models['Model-1'].rootAssembly.Set(edges=
+    mdb.models['Model-1'].rootAssembly.instances['Part-1'].edges.getSequenceFromMask(
+    mask=('[#10000 #10 #1000 #0 #400 #0 #100', ' #0 #10000000 #0:3 #40 ]', ), )
+    , name='Set-4')
+mdb.models['Model-1'].DisplacementBC(amplitude='Amp-1', createStepName='Step-1'
+    , distributionType=UNIFORM, fieldName='', fixed=OFF, localCsys=None, name=
+    'BC-2', region=mdb.models['Model-1'].rootAssembly.sets['Set-4'], u1=-10.0, 
+    u2=0.0, u3=0.0, ur1=0.0, ur2=0.0, ur3=0.0)
+mdb.models['Model-1'].parts['Part-1'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=1)
+mdb.models['Model-1'].parts['Part-1'].Set(faces=
+    mdb.models['Model-1'].parts['Part-1'].faces.getSequenceFromMask(mask=(
+    '[#ffffffff:12 #ff ]', ), ), name='AllFaces')
+mdb.models['Model-1'].parts['Part-1'].setElementType(elemTypes=(ElemType(
+    elemCode=S4R, elemLibrary=EXPLICIT, secondOrderAccuracy=OFF, 
+    hourglassControl=DEFAULT), ElemType(elemCode=S3R, elemLibrary=EXPLICIT)), 
+    regions=mdb.models['Model-1'].parts['Part-1'].sets['AllFaces'])
+mdb.models['Model-1'].parts['Part-1'].generateMesh()
+mdb.models['Model-1'].rootAssembly.regenerate()
+mdb.Job(contactPrint=OFF, description='', echoPrint=OFF, explicitPrecision=
+    SINGLE, getMemoryFromAnalysis=True, historyPrint=OFF, memory=90, 
+    memoryUnits=PERCENTAGE, model='Model-1', modelPrint=OFF, 
+    multiprocessingMode=THREADS, name='Job-Tr-chiral-7x7-0', 
+    nodalOutputPrecision=SINGLE, numCpus=4, numDomains=4, numGPUs=0, 
+    resultsFormat=ODB, scratch='', type=ANALYSIS, userSubroutine='')
+mdb.jobs['Job-Tr-chiral-7x7-0'].submit(consistencyChecking=OFF)
+mdb.jobs['Job-Tr-chiral-7x7-0'].waitForCompletion()
+# Save by dolin on 2026_04_30-22.34.40; build 2024 2023_09_21-20.55.25 RELr426 190762

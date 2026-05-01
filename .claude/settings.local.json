@@ -49,7 +49,8 @@
       "Bash(powershell -Command \"Start-Sleep 1800; cd e:/ma; Get-ChildItem dataset_results/ | Select-Object Name, Length\")",
       "Bash(powershell -Command \"cd e:/ma; Get-ChildItem dataset_results/\")",
       "Bash(powershell -Command \"cd e:/ma; python -c \\\\\"import numpy as np; d = np.load\\('dataset.npz'\\); print\\('params:', d['params'].shape\\); print\\('E_eff:', d['E_eff'].shape\\); print\\('poisson:', d['poisson'].shape\\); print\\('mass:', d['mass'].shape\\); print\\('E_eff:', d['E_eff']\\); print\\('mass:', d['mass']\\)\\\\\"\")",
-      "Bash(powershell -Command \"cd e:/ma; Get-ChildItem dataset_results/; Get-ChildItem -Filter 'Job-Tr-chiral*'; Get-ChildItem -Filter 'chiral-Tr*'; Get-ChildItem dataset_summary.csv\")"
+      "Bash(powershell -Command \"cd e:/ma; Get-ChildItem dataset_results/; Get-ChildItem -Filter 'Job-Tr-chiral*'; Get-ChildItem -Filter 'chiral-Tr*'; Get-ChildItem dataset_summary.csv\")",
+      "Bash(git checkout *)"
     ],
     "additionalDirectories": [
       "e:\\e\\ma",

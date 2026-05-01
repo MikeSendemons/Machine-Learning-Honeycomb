@@ -10,6 +10,10 @@ try:
     _src = os.path.dirname(os.path.abspath(__file__))
 except NameError:
     _src = os.path.abspath('.')
+# 检测是否在项目根目录运行（src/ 子目录存在）
+_src_src = os.path.join(_src, 'src')
+if os.path.isdir(_src_src):
+    _src = _src_src
 if _src not in sys.path:
     sys.path.insert(0, _src)
 
