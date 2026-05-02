@@ -51,8 +51,8 @@ def _cleanup_job_files(job_name, sample_id, keep_cae=False):
                 pass
 
 
-def run_simulation(rr, tt, sample_id, x_number=11, y_number=11, l=10, h=20,
-                   memory_pct=90, save_cae=False):
+def run_simulation(rr, tt, sample_id, x_number=7, y_number=7, l=10, h=20,
+                   memory_pct=30, num_cpus=8, scratch_dir=None, save_cae=False):
     """
     运行单次手性蜂窝仿真，完成后自动提交作业并执行后处理。
 
@@ -211,11 +211,15 @@ def run_simulation(rr, tt, sample_id, x_number=11, y_number=11, l=10, h=20,
 
     # 作业
     job_name = f'Job-Tr-chiral-{sample_id}'
+    job_scratch = scratch_dir if scratch_dir else ''
+    if job_scratch:
+        os.makedirs(job_scratch, exist_ok=True)
     mdb.Job(name=job_name, model='Model-1', description='', type=ANALYSIS,
             explicitPrecision=SINGLE, nodalOutputPrecision=SINGLE,
             echoPrint=OFF, modelPrint=OFF, contactPrint=OFF, historyPrint=OFF,
-            userSubroutine='', scratch='', resultsFormat=ODB,
-            multiprocessingMode=THREADS, numCpus=128, numDomains=128, numGPUs=0,
+            userSubroutine='', scratch=job_scratch, resultsFormat=ODB,
+            multiprocessingMode=THREADS, numCpus=num_cpus, numDomains=num_cpus,
+            numGPUs=0,
             memory=memory_pct, memoryUnits=PERCENTAGE,
             getMemoryFromAnalysis=True)
 

@@ -135,7 +135,7 @@ def _build_arc_wall(arch, thickness, height, n_seg=10):
     return np.concatenate(triangles, axis=0).astype(np.float32)
 
 
-def generate_stl(x_number=11, y_number=11, l=10.0, height=20.0,
+def generate_stl(x_number=7, y_number=7, l=10.0, height=20.0,
                  wall_thickness=None, seed=None, output='chiral_honeycomb.stl'):
     """
     生成手性蜂窝 3D 打印模型并保存为 STL。
@@ -216,8 +216,8 @@ def generate_stl(x_number=11, y_number=11, l=10.0, height=20.0,
 def main():
     parser = argparse.ArgumentParser(description='手性蜂窝 3D 打印模型生成器')
     parser.add_argument('--output', default='chiral_honeycomb.stl')
-    parser.add_argument('--x-number', type=int, default=11)
-    parser.add_argument('--y-number', type=int, default=11)
+    parser.add_argument('--x-number', type=int, default=7)
+    parser.add_argument('--y-number', type=int, default=7)
     parser.add_argument('--cell-size', type=float, default=10,
                         help='胞元边长 l (mm)')
     parser.add_argument('--height', type=float, default=20,

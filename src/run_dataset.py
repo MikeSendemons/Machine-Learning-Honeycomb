@@ -3,13 +3,14 @@
 数据集生成管理器 — 用于神经网络训练数据制备
 
 功能:
-  1. Sobol 低差异序列采样生成 rr [2,3] 和 tt {1,2} 参数矩阵
+  1. Sobol 低差异序列采样生成 rr [2,3] 和 tt {0.4,1.2} 参数矩阵
   2. 并行调度 Abaqus 工作进程，支持单机多核并发
   3. 断点恢复 — 中断后重新运行会自动跳过已完成样本
   4. 支持增量扩展 — 用同一随机种子可追加生成新样本，不影响已有数据
 
 用法:
   python run_dataset.py                      # 使用默认配置
+  python run_dataset.py --server             # 服务器预设 (128核/1TB/RAM盘)
   python run_dataset.py --samples 5000       # 自定义样本量
   python run_dataset.py --workers 6          # 自定义并行数
   python run_dataset.py --resume             # 仅恢复中断任务（不重新生成参数）
@@ -48,11 +49,13 @@ CONFIG = {
     'N_SAMPLES': 2000,
     'MAX_WORKERS': 4,
     'MEMORY_PCT': 30,
-    'X_NUMBER': 11,
-    'Y_NUMBER': 11,
+    'NUM_CPUS': 8,
+    'SCRATCH_DIR': None,     # RAM 盘路径，如 'R:/abaqus_scratch'
+    'X_NUMBER': 7,
+    'Y_NUMBER': 7,
     'L': 10,
     'H': 20,
-    'WORK_DIR': os.path.dirname(os.path.dirname(os.path.abspath(__file__))),  # 项目根目录（src/ 的父目录）
+    'WORK_DIR': os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
     'PARAM_FILE': 'dataset_params.npy',
     'RESULTS_DIR': 'dataset_results',
     'SUMMARY_FILE': 'dataset_summary.csv',
@@ -61,6 +64,14 @@ CONFIG = {
     'ABAQUS_CMD': 'abaqus',
     'TIMEOUT_S': 7200,
     'SOBOL_SEED': 42,
+}
+
+# 服务器预设 — 128 核 / 1TB 内存 / 100GB RAM 盘 (R:)
+SERVER_PRESET = {
+    'MAX_WORKERS': 50,
+    'MEMORY_PCT': 1.5,
+    'NUM_CPUS': 4,
+    'SCRATCH_DIR': 'R:/abaqus_scratch',
 }
 # ============================================================
 # 输出字段名常量 — 下游代码通过此接口访问
@@ -117,9 +128,9 @@ def generate_parameters(cfg):
     print(f'生成 Sobol 参数: {total} 样本 × {n_dims} 维度')
     raw = sobol_sampling(total, n_dims, seed=cfg['SOBOL_SEED'])
 
-    # tt: 离散 {1, 2}，  rr: 连续 [2, 3)
+    # tt: 离散 {0.4, 1.2}，  rr: 连续 [2, 3)
     new_raw = raw[existing_n:]
-    tt = np.where(new_raw[:, :n_cells] < 0.5, 1, 0.5)
+    tt = np.where(new_raw[:, :n_cells] < 0.5, 0.4, 1.2)
     rr = new_raw[:, n_cells:] * 1.0 + 2.0
     new_params = np.column_stack([tt, rr])
 
@@ -186,12 +197,24 @@ def run_worker(cfg, sample_id):
     results_dir = os.path.join(cfg['WORK_DIR'], cfg['RESULTS_DIR'])
     os.makedirs(results_dir, exist_ok=True)
 
+    # 若配置了 RAM 盘，为每个作业创建独立子目录作为工作目录
+    scratch_dir = cfg.get('SCRATCH_DIR')
+    if scratch_dir:
+        job_dir = os.path.join(scratch_dir, f'job_{sample_id}')
+        os.makedirs(job_dir, exist_ok=True)
+    else:
+        job_dir = cfg['WORK_DIR']
+
     # 写配置文件（Abaqus 在 Windows 上无法正确传递命令行参数）
     worker_cfg = {
         'sample_id': sample_id,
         'param_file': os.path.join(cfg['WORK_DIR'], cfg['PARAM_FILE']),
         'results_dir': results_dir,
         'memory_pct': cfg['MEMORY_PCT'],
+        'num_cpus': cfg['NUM_CPUS'],
+        'scratch_dir': job_dir if scratch_dir else None,
+        'x_number': cfg['X_NUMBER'],
+        'y_number': cfg['Y_NUMBER'],
     }
     config_path = os.path.join(cfg['WORK_DIR'], cfg['RESULTS_DIR'], f'_job_{sample_id}.json')
     with open(config_path, 'w') as f:
@@ -205,7 +228,7 @@ def run_worker(cfg, sample_id):
     try:
         result = subprocess.run(
             cmd_str,
-            cwd=cfg['WORK_DIR'],
+            cwd=job_dir,
             capture_output=True,
             text=True,
             timeout=cfg['TIMEOUT_S'],
@@ -231,6 +254,13 @@ def run_worker(cfg, sample_id):
             os.remove(config_path)
         except OSError:
             pass
+        # 清理 RAM 盘上的作业目录
+        if scratch_dir:
+            try:
+                import shutil
+                shutil.rmtree(job_dir, ignore_errors=True)
+            except Exception:
+                pass
 
 
 def build_summary(cfg):
@@ -398,16 +428,29 @@ def main():
                         help='仅查看进度，不运行仿真')
     parser.add_argument('--fresh', action='store_true',
                         help='重新采样：清除所有已有参数和结果，从头生成')
+    parser.add_argument('--server', action='store_true',
+                        help='使用服务器预设 (128核/1TB/RAM盘)')
+    parser.add_argument('--cpu', type=int, default=None,
+                        help=f'每个 Abaqus 作业使用的 CPU 数 (默认 {CONFIG["NUM_CPUS"]})')
+    parser.add_argument('--scratch', type=str, default=None,
+                        help='Abaqus 暂存目录 (如 R:/abaqus_scratch)')
     args = parser.parse_args()
 
     # 合并配置
     cfg = dict(CONFIG)
+    if args.server:
+        for k, v in SERVER_PRESET.items():
+            cfg[k] = v
     if args.samples:
         cfg['N_SAMPLES'] = args.samples
     if args.workers:
         cfg['MAX_WORKERS'] = args.workers
     if args.memory:
         cfg['MEMORY_PCT'] = args.memory
+    if args.cpu:
+        cfg['NUM_CPUS'] = args.cpu
+    if args.scratch:
+        cfg['SCRATCH_DIR'] = args.scratch
 
     os.makedirs(cfg['WORK_DIR'], exist_ok=True)
 
@@ -460,7 +503,10 @@ def main():
 
     print(f'\n开始处理: {len(pending)} 个样本'
           f'  (并行 {cfg["MAX_WORKERS"]} 进程, '
+          f'{cfg["NUM_CPUS"]} 核/进程, '
           f'内存 {cfg["MEMORY_PCT"]}%/进程)')
+    if cfg['SCRATCH_DIR']:
+        print(f'  暂存目录: {cfg["SCRATCH_DIR"]}')
     print_status(cfg)
     print()
 

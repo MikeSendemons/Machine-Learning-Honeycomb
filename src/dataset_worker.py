@@ -38,19 +38,21 @@ sample_id = cfg['sample_id']
 param_file = cfg['param_file']
 results_dir = cfg['results_dir']
 memory_pct = cfg.get('memory_pct', 30)
+num_cpus = cfg.get('num_cpus', 8)
+scratch_dir = cfg.get('scratch_dir', None)
+x_number = cfg.get('x_number', 7)
+y_number = cfg.get('y_number', 7)
 
 # 加载参数
 params = np.load(param_file)
-n_dims = params.shape[1]
-n_cells = n_dims // 2  # tt 和 rr 各占一半
 
-# 恢复胞元尺寸
-x_number = 7
-y_number = 7
+# 验证参数维度
+n_dims = params.shape[1]
+n_cells = n_dims // 2
 assert n_cells == x_number * y_number, \
     f'参数维度 {n_dims} 不匹配 {x_number}x{y_number} 胞元 ({n_cells})'
 
-tt_flat = params[sample_id, :n_cells].astype(int)
+tt_flat = params[sample_id, :n_cells]
 rr_flat = params[sample_id, n_cells:]
 
 tt = tt_flat.reshape(x_number, y_number)
@@ -74,6 +76,7 @@ from simulation_core import run_simulation
 result = run_simulation(rr, tt, sample_id,
                         x_number=x_number, y_number=y_number,
                         l=10, h=20, memory_pct=memory_pct,
+                        num_cpus=num_cpus, scratch_dir=scratch_dir,
                         save_cae=False)
 
 # 保存结果

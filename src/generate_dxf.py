@@ -75,7 +75,7 @@ def sample_arc_points(start, end, tangent, n=30):
     return pts
 
 
-def generate_dxf(x_number=11, y_number=11, l=10, seed=None, output='chiral_structure.dxf'):
+def generate_dxf(x_number=7, y_number=7, l=10, seed=None, output='chiral_structure.dxf'):
     """生成随机手性蜂窝结构的 DXF 文件。"""
     rng = np.random.RandomState(seed)
     rr = rng.rand(x_number, y_number) + 2.0   # [2, 3)
@@ -106,9 +106,9 @@ def main():
     parser = argparse.ArgumentParser(description='手性蜂窝结构 DXF 生成器')
     parser.add_argument('--output', default='chiral_structure.dxf',
                         help='输出 DXF 文件路径')
-    parser.add_argument('--x-number', type=int, default=11,
+    parser.add_argument('--x-number', type=int, default=7,
                         help='X 方向胞元数')
-    parser.add_argument('--y-number', type=int, default=11,
+    parser.add_argument('--y-number', type=int, default=7,
                         help='Y 方向胞元数')
     parser.add_argument('--cell-size', type=float, default=10,
                         help='胞元边长 l')
