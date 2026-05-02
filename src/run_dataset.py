@@ -70,12 +70,14 @@ PARAMS_KEY = 'params'      # (N, 242) 输入参数
 EFF_KEY = 'E_eff'          # (N,) 等效杨氏模量 (GPa)
 POISSON_KEY = 'poisson'    # (N,) 泊松比
 MASS_KEY = 'mass'          # (N,) 结构质量 (t)
+STRAIN_ENERGY_KEY = 'strain_energy' # (N,) 总应变能 (J)
 
 # 仿真结果字典的键名（与 simulation_core.py 返回值一致）
 _RESULT_KEYS = {
     'E_eff_GPa': EFF_KEY,
     'poisson': POISSON_KEY,
     'mass': MASS_KEY,
+    'strain_energy':STRAIN_ENERGY_KEY
 }
 
 
@@ -255,6 +257,7 @@ def build_summary(cfg):
     E_eff = np.full(n_total, np.nan)
     poisson = np.full(n_total, np.nan)
     mass_arr = np.full(n_total, np.nan)
+    strain_energy = np.full(n_total, np.nan)
 
     csv_rows = []
     failed_count = 0
@@ -284,12 +287,14 @@ def build_summary(cfg):
             E_eff[sid] = data.get('E_eff_GPa', np.nan)
             poisson[sid] = data.get('poisson', np.nan)
             mass_arr[sid] = data.get('mass', np.nan)
+            strain_energy[sid] = data.get('strain_energy', np.nan)
 
             csv_rows.append((
                 sid,
                 '' if np.isnan(E_eff[sid]) else E_eff[sid],
                 '' if np.isnan(poisson[sid]) else poisson[sid],
                 '' if np.isnan(mass_arr[sid]) else mass_arr[sid],
+                '' if np.isnan(strain_energy[sid]) else strain_energy[sid],
             ))
 
     # 保存 .npz — 下游 ML 代码通过 np.load() 加载
@@ -297,7 +302,8 @@ def build_summary(cfg):
              params=params,
              E_eff=E_eff,
              poisson=poisson,
-             mass=mass_arr)
+             mass=mass_arr,
+             strain_energy=strain_energy)
     print(f'NPZ 已保存: {npz_path}')
 
     # 保存 .csv — 人类可读
@@ -305,7 +311,7 @@ def build_summary(cfg):
     with open(csv_path, 'w', newline='') as f:
         import csv
         writer = csv.writer(f)
-        writer.writerow(['sample_id', 'E_eff/GPa', 'poisson', 'mass/t'])
+        writer.writerow(['sample_id', 'E_eff/GPa', 'poisson', 'mass/t', 'strain_energy/J'])
         writer.writerows(csv_rows)
 
     n_ok = len(csv_rows)

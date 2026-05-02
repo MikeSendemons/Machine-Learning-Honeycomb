@@ -57,7 +57,8 @@ for size in sizes:
         if 'E_eff_GPa' in result:
             print(f'[{sample_id}] E_eff = {result["E_eff_GPa"]:.4f} GPa, '
                   f'Poisson = {result["poisson"]:.4f}, '
-                  f'Mass = {result["mass"]:.4f} t')
+                  f'Mass = {result["mass"]:.4f} t'
+                  f'Strain_energy = {result["strain_energy"]:.4f} J')
         else:
             print(f'[{sample_id}] 仿真完成，后处理未执行，Mass = {result["mass"]:.4f} t')
 

@@ -237,6 +237,9 @@ def run_simulation(rr, tt, sample_id, x_number=11, y_number=11, l=10, h=20,
         y_max = y_number * l
         rightside, downside, upside = [], [], []
 
+        assembly_region = s1.historyRegions['Assembly ASSEMBLY']
+        energy = assembly_region.historyOutputs['ALLIE'].data[-1][1]
+
         for name in s1.historyRegions.keys():
             if 'Node PART-1.' in name:
                 region = s1.historyRegions[name]
@@ -275,7 +278,7 @@ def run_simulation(rr, tt, sample_id, x_number=11, y_number=11, l=10, h=20,
             if save_cae:
                 mdb.saveAs(f'chiral-Tr-{sample_id}')
             _cleanup_job_files(job_name, sample_id, keep_cae=save_cae)
-            return {'E_eff_GPa': E_eff_GPa, 'poisson': poisson, 'mass': mass}
+            return {'E_eff_GPa': E_eff_GPa, 'poisson': poisson, 'mass': mass, 'strain_energy':energy}
 
     except Exception as e:
         failed = True
