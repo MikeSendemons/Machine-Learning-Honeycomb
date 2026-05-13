@@ -2,7 +2,7 @@
 dataset_results/
 
 # 数据集文件
-mpdata/
+mpdata/dataset_results
 
 # 训练输出
 *.pt
