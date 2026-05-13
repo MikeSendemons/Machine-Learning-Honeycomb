@@ -55,27 +55,29 @@ def normalize(y_train, y_val):
 
 
 # ============================================================
-# CNN  ~2,019 参数量
+# CNN  ~2,399 参数量  (Optuna 优化)
 #
-#   Conv2d(2,6,k3,p1):   6*(2*9+1)   =   114
-#   Conv2d(6,34,k3,p1): 34*(6*9+1)   = 1,870
-#   AdaptiveAvgPool2d(1)              →    34
-#   Linear(34,1):        34*1+1       =    35
+#   Conv2d(2,10,k3,p1): 10*(2*9+1)   =   190
+#   GELU
+#   Conv2d(10,24,k3,p1): 24*(10*9+1) = 2,184
+#   GELU
+#   AdaptiveAvgPool2d(1)              →    24
+#   Linear(24,1):        24*1+1       =    25
 #   ─────────────────────────────────────────
-#   Total                              2,019
+#   Total                              2,399
 # ============================================================
 class ChiralCNN(nn.Module):
     def __init__(self, in_channels=2, grid_size=7):
         super().__init__()
         self.conv = nn.Sequential(
-            nn.Conv2d(in_channels, 6, 3, padding=1),     # 114
-            nn.ReLU(inplace=True),
-            nn.Conv2d(6, 34, 3, padding=1),              # 1,870
-            nn.ReLU(inplace=True),
+            nn.Conv2d(in_channels, 10, 3, padding=1),    # 190
+            nn.GELU(),
+            nn.Conv2d(10, 24, 3, padding=1),             # 2,184
+            nn.GELU(),
             nn.AdaptiveAvgPool2d(1),
             nn.Flatten(),
         )
-        self.head = nn.Linear(34, 1)                     # 35
+        self.head = nn.Linear(24, 1)                     # 25
 
     def forward(self, x):
         return self.head(self.conv(x))
@@ -138,8 +140,8 @@ def main():
     parser = argparse.ArgumentParser(description='CNN 手性蜂窝代理模型训练')
     parser.add_argument('--data', default='dataset.npz', help='数据集路径')
     parser.add_argument('--epochs', type=int, default=400, help='训练轮数')
-    parser.add_argument('--batch', type=int, default=32, help='批次大小')
-    parser.add_argument('--lr', type=float, default=1e-3, help='学习率')
+    parser.add_argument('--batch', type=int, default=48, help='批次大小')
+    parser.add_argument('--lr', type=float, default=3.5e-3, help='学习率')
     parser.add_argument('--val-split', type=float, default=0.2, help='验证集比例')
     parser.add_argument('--seed', type=int, default=42, help='随机种子')
     parser.add_argument('--output', default='cnn_model.pt', help='模型保存路径')
@@ -198,7 +200,7 @@ def main():
                             batch_size=args.batch, shuffle=False)
 
     criterion = nn.MSELoss()
-    optimizer = optim.Adam(model.parameters(), lr=args.lr)
+    optimizer = optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
     scheduler = optim.lr_scheduler.ReduceLROnPlateau(
         optimizer, mode='min', factor=0.5, patience=40, min_lr=1e-6)
 
