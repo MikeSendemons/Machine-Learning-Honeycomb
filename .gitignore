@@ -1,0 +1,44 @@
+# 仿真结果
+dataset_results/
+
+# 数据集文件
+mpdata/
+
+# 训练输出
+*.pt
+*.pth
+training_curves.png
+*.keras
+
+# 服务器打包
+server_package.zip
+
+# Abaqus 生成文件
+*.rpy
+*.rpy.*
+*.cae
+*.jnl
+*.odb
+*.com
+*.msg
+*.stt
+*.mdl
+*.023
+*.log
+*.dat
+*.abq
+*.sta
+*.prt
+*.sim
+abq.app_cache
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vs/
+.vscode/
+
+# Claude 本地配置
+.claude/settings.local.json
