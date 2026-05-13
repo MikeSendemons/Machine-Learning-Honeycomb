@@ -50,7 +50,16 @@
       "Bash(powershell -Command \"cd e:/ma; Get-ChildItem dataset_results/\")",
       "Bash(powershell -Command \"cd e:/ma; python -c \\\\\"import numpy as np; d = np.load\\('dataset.npz'\\); print\\('params:', d['params'].shape\\); print\\('E_eff:', d['E_eff'].shape\\); print\\('poisson:', d['poisson'].shape\\); print\\('mass:', d['mass'].shape\\); print\\('E_eff:', d['E_eff']\\); print\\('mass:', d['mass']\\)\\\\\"\")",
       "Bash(powershell -Command \"cd e:/ma; Get-ChildItem dataset_results/; Get-ChildItem -Filter 'Job-Tr-chiral*'; Get-ChildItem -Filter 'chiral-Tr*'; Get-ChildItem dataset_summary.csv\")",
-      "Bash(git checkout *)"
+      "Bash(git checkout *)",
+      "Bash(ping -n 2 github.com)",
+      "Bash(curl -v --connect-timeout 10 https://github.com)",
+      "Bash(env)",
+      "Bash(git config *)",
+      "Bash(GIT_TRACE=1 GIT_CURL_VERBOSE=1 git push -u origin main)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(GIT_CURL_VERBOSE=1 GIT_TRACE=1 git ls-remote origin --exit-code)",
+      "Bash(ssh -T -o ConnectTimeout=10 git@github.com)"
     ],
     "additionalDirectories": [
       "e:\\e\\ma",

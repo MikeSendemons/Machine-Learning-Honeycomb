@@ -9,7 +9,8 @@
       "Bash(powershell -Command \"Start-Sleep 600; cd e:/ma; Get-ChildItem dataset_results/\")",
       "Bash(powershell -Command \"Get-Process -Name explicit -ErrorAction SilentlyContinue | Measure-Object | Select-Object -ExpandProperty Count; cd e:/ma; Get-ChildItem dataset_results/ | Select-Object Name, Length\")",
       "Bash(powershell -Command \"cd e:/ma; Get-Content dataset_results/0.json; Write-Output '---'; Get-Content dataset_results/1.json; Write-Output '---'; Get-Content dataset_results/2.json\")",
-      "Bash(powershell -Command \"cd e:/ma; Write-Output '=== Solver files ==='; Get-ChildItem -Filter 'Job-Tr-chiral*' | Measure-Object | Select-Object -ExpandProperty Count; Write-Output '=== CAE files ==='; Get-ChildItem -Filter 'chiral-Tr*' | Measure-Object | Select-Object -ExpandProperty Count; Write-Output '=== Generating summary ==='; python run_dataset.py --summary-only\")"
+      "Bash(powershell -Command \"cd e:/ma; Write-Output '=== Solver files ==='; Get-ChildItem -Filter 'Job-Tr-chiral*' | Measure-Object | Select-Object -ExpandProperty Count; Write-Output '=== CAE files ==='; Get-ChildItem -Filter 'chiral-Tr*' | Measure-Object | Select-Object -ExpandProperty Count; Write-Output '=== Generating summary ==='; python run_dataset.py --summary-only\")",
+      "Bash(/c/Users/dolin/miniconda3/envs/bnn/python.exe -c \"import torch; print\\(f'PyTorch {torch.__version__}'\\); print\\(f'CUDA: {torch.cuda.is_available\\(\\)}'\\)\")"
     ]
   }
 }
