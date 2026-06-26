@@ -41,4 +41,13 @@ __pycache__/
 .vscode/
 
 # Claude 本地配置
-.claude/settings.local.json
+.claude/
+CLAUDE.md
+
+# Reasonix 本地配置
+.reasonix/
+reasonix.toml
+plans/
+
+# 临时工作目录
+work_temp/
