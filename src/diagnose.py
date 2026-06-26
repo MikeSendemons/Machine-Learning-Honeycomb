@@ -4,7 +4,7 @@ import torch, torch.nn as nn
 from torch.utils.data import DataLoader, TensorDataset
 
 # ---- 数据加载（与 train_cnn.py 完全一致） ----
-data = np.load('mpdata/dataset.npz')
+data = np.load('mpdata/dataset_merged.npz')
 params = data['params']
 targets = data['strain_energy'].copy()
 mask = ~np.isnan(targets)
@@ -29,7 +29,7 @@ mean = y_train_all.mean()
 std = y_train_all.std()
 y_val_norm = (y_val - mean) / std
 
-device = 'cuda'
+device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 print(f'Total valid: {n}, Train: {len(y_train_all)}, Val: {len(y_val)}')
 print(f'StrainEnergy: mean={mean:.2f}, std={std:.2f}\n')
