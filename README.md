@@ -13,8 +13,12 @@
 │   ├── main_workflow.py          #   单算例基准测试（Abaqus 环境运行）
 │   ├── generate_dxf.py           #   DXF 导出工具
 │   ├── generate_stl.py           #   STL 导出工具（3D 打印）
-│   ├── train_cnn.py              #   CNN 代理模型训练
-│   └── diagnose.py               #   模型诊断（规模/数据量对比）
+│   ├── train_cnn.py              #   CNN 代理模型训练（每力学量一专属网络）
+│   ├── diagnose.py               #   模型诊断（规模/数据量对比）
+│   ├── constants.py              #   训练/反向设计共享常量（单一真相源）
+│   ├── surrogate.py              #   代理封装（物理量进 → 物理量出，供反向设计）
+│   ├── inverse_design.py         #   反向设计：CNN 代理 + NSGA-II 三目标优化
+│   └── verify_design.py          #   反向设计闭环校核（Abaqus 环境运行）
 ├── mpdata/                       # 数据集输出（示例）
 ├── work_temp/                    # Python 2.7 旧版脚本备份
 ├── CLAUDE.md
@@ -116,6 +120,59 @@ python src/diagnose.py
 | 5,993 | 0.854 | 2.15 |
 
 MLP（98→4→1, 401 参数）R²=0.670，CNN 的空间卷积结构显著优于展平 MLP。
+
+### 反向设计（给定性能 → 反求胞元参数）
+
+在已训练的代理之上，用 **NSGA-II 三目标优化**反求满足目标力学性能 `(E*, ν*, U*)`
+的胞元参数场。代理作适应度引擎（每次评价仅一次前向传播），进化阶段不调用 Abaqus，
+仅最终选解回代仿真校核。方法与流程详见 [`plans/inverse_design_反向设计模块文档.md`](plans/inverse_design_反向设计模块文档.md)。
+
+> 说明：文档原设想单个 MIMO 三输出网络；本仓库已演进为**每力学量一专属网络**
+> （精度更优），故 `surrogate.py` 直接包裹现有三个 checkpoint
+> （`cnn_E_eff.pt` / `cnn_poisson.pt` / `cnn_strain_energy.pt`）对外提供统一
+> `predict → (M,3)`，无需重训。若将来改回 MIMO，传 `--model cnn_mimo.pt` 即可无缝切换。
+
+**运行环境：torch / pymoo 只装在 pytorch 虚拟环境里，须用该环境的解释器，不能用系统默认 `python`。**
+本机为 `E:\anaconda3\envs\pytorch\python.exe`（或先 `conda activate pytorch` 再用 `python`）。
+依赖一次性安装：`E:\anaconda3\envs\pytorch\python.exe -m pip install "pymoo>=0.6"`
+
+反求：目标 E=1.77e-6 GPa, ν=-0.27, U=41 J，各 5% 容差，ν 单独给权。
+**PowerShell 用户注意：命令须写在一行**（PowerShell 不支持 `\` 续行，多行请用反引号 `` ` ``）。
+
+```powershell
+& "E:\anaconda3\envs\pytorch\python.exe" src/inverse_design.py --target-E 1.77e-6 --target-nu -0.27 --target-U 41 --tol 0.05 0.05 0.05 --mode full --pop 120 --gen 300 --weights 0.25 0.5 0.25 --out designs
+```
+
+已 `conda activate pytorch` 时可简写为 `python ...`。bash / 同等多行写法：
+
+```bash
+"E:/anaconda3/envs/pytorch/python.exe" src/inverse_design.py \
+  --target-E 1.77e-6 --target-nu -0.27 --target-U 41 \
+  --tol 0.05 0.05 0.05 --mode full \
+  --pop 120 --gen 300 --weights 0.25 0.5 0.25 \
+  --out designs/
+```
+
+- 决策变量参数化：`--mode full`(98 维, 默认) / `grouped`(同心环分组) / `uniform`(全场同参)
+- 混合目标：`--objectives match match max`（如最大化应变能吸收）
+
+闭环校核（**Abaqus 2021 / Python 2.7** 内核环境）：回代 FEM 复算真实 `E/ν/U` 并与代理预测对比、判定是否落入容差。`verify_design.py` 自包含（不依赖 simulation_core/torch/pymoo），结果同时写入 `designs/verify_result.json`。
+
+方式一 —— 命令行批处理（需本机 FlexNet 许可证服务可用）：
+
+```bat
+"C:\SIMULIA\Commands\abq2021.bat" cae noGUI=src/verify_design.py -- designs/selected_params.npy
+```
+
+方式二 —— **GUI 手动运行**（许可证只在交互式可用时用这个）：
+打开 Abaqus/CAE → `File → Run Script...` → 选择 `src/verify_design.py`。
+GUI 下无 `-- 参数`，脚本自动读取 `RUN_CONFIG['params_path']`（默认 `designs/selected_params.npy`）；
+若 `__file__` 未定义，脚本用顶部 `PROJECT_ROOT` 兜底定位仓库。
+注意：脚本会 `Mdb()` 新建模型，会清空当前 CAE 中未保存的工作。
+
+产物写入 `designs/`：`pareto.csv`（完整前沿）、`selected_params.npy`（选中设计的 98 维
+参数，物理单位，可直接喂 FEM）、`selected_report.json`（目标/容差/预测/可达域）、
+`pareto.png`（ν–E、ν–U 投影 + 容差盒 + 选中解）。
 
 ## 核心参数
 

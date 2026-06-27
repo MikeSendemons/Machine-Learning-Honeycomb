@@ -1,6 +1,9 @@
 # 仿真结果
 dataset_results/
 
+# 反向设计产物
+designs/
+
 # 数据集文件
 mpdata/dataset_results
 

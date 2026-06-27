@@ -1,4 +1,7 @@
+# -*- coding: utf-8 -*-
 # 该模块作用为生成胞元模型
+# 注：首行 PEP 263 编码声明为兼容 Abaqus 2021 / Python 2.7（含中文注释的源文件
+#     在 2.7 下必须声明编码；对 Python 3 无影响）。
 import numpy as np
 
 

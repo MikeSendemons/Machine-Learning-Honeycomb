@@ -1,0 +1,15 @@
+# 系统 Python 环境（训练 / 反向设计；与 run_dataset.py 同环境）
+# 注意：训练与反向设计须用装有 torch 的环境，本仓库为
+#       E:\anaconda3\envs\pytorch\python.exe
+torch
+numpy
+matplotlib
+pymoo>=0.6        # NSGA-II 多目标优化（反向设计）
+scipy             # Sobol 采样（run_dataset.py）
+
+# Abaqus 内核环境（simulation_core.py / dataset_worker.py / verify_design.py）
+# 只依赖 Abaqus 自带的 numpy，无需安装 torch/pymoo。
+
+# 导出工具（可选）
+ezdxf             # generate_dxf.py
+numpy-stl         # generate_stl.py
